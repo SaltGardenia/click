@@ -26,6 +26,9 @@ Unreleased
 
 - Drop support for Python 3.10. {pr}`3920` {pr}`3921`
 
+- Fix the `AliasedGroup` example so an unknown command does not raise
+  `AttributeError`. {issue}`2402`
+
 - Remove deprecated classes and functions: {pr}`3929`
 
   - `BaseCommand`, deprecated in 8.2, is removed. Use {class}`Command`
