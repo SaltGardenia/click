@@ -69,6 +69,16 @@ arguments arbitrary (which is called variadic) and can only be used
 once. The arguments are then packed as a tuple and passed to the
 function.
 
+A required variadic argument may not follow an optional argument. Click
+raises a `TypeError` when parsing, because it cannot tell whether the
+first value belongs to the optional argument or to the variadic one. Use
+an option for the optional value instead.
+
+An optional argument before an optional variadic argument is allowed, but
+the optional argument consumes the first value, and the variadic receives
+the rest. Use this arrangement sparingly, since an option is usually
+clearer.
+
 ```{eval-rst}
 .. click:example::
 

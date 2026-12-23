@@ -23,6 +23,8 @@ Unreleased
 - An optional argument declared before a required variadic (`nargs=-1`)
   argument raises a `TypeError` when parsing, since its default could never be
   used. Use an option instead. {pr}`3924`
+- Clarify the restrictions on optional arguments before variadic arguments.
+  {issue}`3927`
 
 - Drop support for Python 3.10. {pr}`3920` {pr}`3921`
 
